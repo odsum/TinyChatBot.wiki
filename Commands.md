@@ -35,5 +35,5 @@ Set room announcement, default in config.py
 `!announcement `
 
 Bot will reply responses in public or private if false.
-`!verobose`
+`!verbose`
 
