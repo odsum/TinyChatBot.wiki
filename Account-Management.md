@@ -1,14 +1,15 @@
-!acc
+# !acc
 
-To add user to bot
-!acc add <account> <level> <welcomemessage>
-e.g. !acc add odsum mod ya kids rap, that's cool
+## To add user to bot
+`!acc add <account> <level> <welcomemessage>`
 
-Levels: Numbers don't seem to work right now.   Use admin, mod, whitelist/verified, ban, camban
+_e.g. !acc add odsum mod ya kids rap, that's cool_
 
-Faster ways to adding ban/cambans
-!acc camban <account> <reason>
-!acc ban <account> <reason>
+**Levels:** Numbers don't seem to work right now.   Use admin, mod, whitelist/verified, ban, camban
 
-To delete an account
-!acc del <account>
+### Faster ways to adding ban/cambans
+`!acc camban <account> <reason>`
+`!acc ban <account> <reason>`
+
+### To delete an account
+`!acc del <account>`
